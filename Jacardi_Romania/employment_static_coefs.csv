@@ -1,0 +1,142 @@
+Category,CategoryName,Factor,Coefficient
+1,Employed,Intercept,0
+2,Unemployed,Intercept,8.03813616128361
+2,Unemployed,Gender,-1.77841266992435
+2,Unemployed,Age,-0.45601904240199
+2,Unemployed,AgeRcs1,25.4754816532389
+2,Unemployed,AgeRcs2,-46.0116456125792
+2,Unemployed,AgeRcs3,21.2925038468312
+2,Unemployed,AgeRcs4,-1.43030375076039
+2,Unemployed,AgeRcs5,-5.36059370613526
+2,Unemployed,AgeRcs6,37.7072605325989
+2,Unemployed,AgeRcs7,-57.698234041623
+2,Unemployed,AgeRcs8,29.8607973491593
+2,Unemployed,EducationISCED01,1.33450626270773
+2,Unemployed,EducationISCED2,0.869978901016975
+2,Unemployed,EducationISCED4,-1.14381193018555
+2,Unemployed,EducationISCED5,-1.36970356343073
+2,Unemployed,EducationISCED6,-0.778003820625084
+2,Unemployed,EducationISCED7,-1.28939207477476
+2,Unemployed,EducationISCED8,-2.18991045025997
+2,Unemployed,EducationISCED2*SchoolFade,-1.36167544088806
+2,Unemployed,Age*Gender,0.087138771967114
+2,Unemployed,AgeRcs1*Gender,-6.79476783317066
+2,Unemployed,AgeRcs2*Gender,13.0463845248213
+2,Unemployed,AgeRcs3*Gender,-6.67589279105296
+2,Unemployed,AgeRcs4*Gender,0.345476698824829
+2,Unemployed,AgeRcs5*Gender,11.694638369068
+2,Unemployed,AgeRcs6*Gender,-81.5094837000959
+2,Unemployed,AgeRcs7*Gender,161.096397850562
+2,Unemployed,AgeRcs8*Gender,-129.27109067126
+3,Retired,Intercept,4.14535890874236
+3,Retired,Gender,-9.48451041488497
+3,Retired,Age,-0.459542673970744
+3,Retired,AgeRcs1,39.7450877040986
+3,Retired,AgeRcs2,-74.7372722446048
+3,Retired,AgeRcs3,37.3906375426322
+3,Retired,AgeRcs4,-3.31399352955053
+3,Retired,AgeRcs5,11.4792482258253
+3,Retired,AgeRcs6,-35.0488696062931
+3,Retired,AgeRcs7,-2.30788048301631
+3,Retired,AgeRcs8,55.9380773827159
+3,Retired,EducationISCED01,0.00669985811990472
+3,Retired,EducationISCED2,-0.0301486603074769
+3,Retired,EducationISCED4,0.426812653468595
+3,Retired,EducationISCED5,-0.235090712536774
+3,Retired,EducationISCED6,-0.555693266610161
+3,Retired,EducationISCED7,-0.774938984175839
+3,Retired,EducationISCED8,-2.72175264675778
+3,Retired,EducationISCED2*SchoolFade,-1.24767326744737
+3,Retired,Age*Gender,0.407627529835435
+3,Retired,AgeRcs1*Gender,-27.6901884986027
+3,Retired,AgeRcs2*Gender,51.9683890887466
+3,Retired,AgeRcs3*Gender,-25.8230941391153
+3,Retired,AgeRcs4*Gender,2.23719090844483
+3,Retired,AgeRcs5*Gender,-10.9394008265046
+3,Retired,AgeRcs6*Gender,67.793929698405
+3,Retired,AgeRcs7*Gender,-89.8585795690512
+3,Retired,AgeRcs8*Gender,16.0604798903714
+4,Unable to work due to long-standing health problems,Intercept,0.88831430685642
+4,Unable to work due to long-standing health problems,Gender,-3.17613407019165
+4,Unable to work due to long-standing health problems,Age,-0.232708759589018
+4,Unable to work due to long-standing health problems,AgeRcs1,16.0619645141078
+4,Unable to work due to long-standing health problems,AgeRcs2,-30.351200407672
+4,Unable to work due to long-standing health problems,AgeRcs3,15.4286671040453
+4,Unable to work due to long-standing health problems,AgeRcs4,-1.41950573279523
+4,Unable to work due to long-standing health problems,AgeRcs5,-5.38062773961773
+4,Unable to work due to long-standing health problems,AgeRcs6,45.4068411112963
+4,Unable to work due to long-standing health problems,AgeRcs7,-114.817355892757
+4,Unable to work due to long-standing health problems,AgeRcs8,118.787232520428
+4,Unable to work due to long-standing health problems,EducationISCED01,3.05341404098991
+4,Unable to work due to long-standing health problems,EducationISCED2,1.33180241750144
+4,Unable to work due to long-standing health problems,EducationISCED4,-1.38017466193079
+4,Unable to work due to long-standing health problems,EducationISCED5,-0.781315357029622
+4,Unable to work due to long-standing health problems,EducationISCED6,-1.50305990266358
+4,Unable to work due to long-standing health problems,EducationISCED7,-1.70169380216053
+4,Unable to work due to long-standing health problems,EducationISCED8,-14.6329109508316
+4,Unable to work due to long-standing health problems,EducationISCED2*SchoolFade,-0.203854550670768
+4,Unable to work due to long-standing health problems,Age*Gender,0.133552733771914
+4,Unable to work due to long-standing health problems,AgeRcs1*Gender,-13.1760036963452
+4,Unable to work due to long-standing health problems,AgeRcs2*Gender,26.1626596854923
+4,Unable to work due to long-standing health problems,AgeRcs3*Gender,-14.1761957392084
+4,Unable to work due to long-standing health problems,AgeRcs4*Gender,1.46317744656025
+4,Unable to work due to long-standing health problems,AgeRcs5*Gender,0.0662356607622295
+4,Unable to work due to long-standing health problems,AgeRcs6*Gender,-8.99980270720129
+4,Unable to work due to long-standing health problems,AgeRcs7*Gender,54.8478437435622
+4,Unable to work due to long-standing health problems,AgeRcs8*Gender,-91.1591842935626
+5,"Student, pupil",Intercept,12.9184283366854
+5,"Student, pupil",Gender,-3.33476136959776
+5,"Student, pupil",Age,-0.553370941742427
+5,"Student, pupil",AgeRcs1,-26.908444204122
+5,"Student, pupil",AgeRcs2,71.1287650719429
+5,"Student, pupil",AgeRcs3,-54.7152818681636
+5,"Student, pupil",AgeRcs4,25.2566958365162
+5,"Student, pupil",AgeRcs5,-205.967447508001
+5,"Student, pupil",AgeRcs6,216.121530580059
+5,"Student, pupil",AgeRcs7,171.591154571882
+5,"Student, pupil",AgeRcs8,-319.77801809498
+5,"Student, pupil",EducationISCED01,-3.99096214615733
+5,"Student, pupil",EducationISCED2,-4.99872591906695
+5,"Student, pupil",EducationISCED4,-3.31601444218219
+5,"Student, pupil",EducationISCED5,-0.373831090635968
+5,"Student, pupil",EducationISCED6,0.023862102813982
+5,"Student, pupil",EducationISCED7,-1.42998419268562
+5,"Student, pupil",EducationISCED8,-15.6194290521395
+5,"Student, pupil",EducationISCED2*SchoolFade,2.30124891248147
+5,"Student, pupil",Age*Gender,0.125461069066132
+5,"Student, pupil",AgeRcs1*Gender,-9.26614706739421
+5,"Student, pupil",AgeRcs2*Gender,15.1235510204696
+5,"Student, pupil",AgeRcs3*Gender,-8.50946380174955
+5,"Student, pupil",AgeRcs4*Gender,22.38500807036
+5,"Student, pupil",AgeRcs5*Gender,51.5845098861877
+5,"Student, pupil",AgeRcs6*Gender,-59.6746967539751
+5,"Student, pupil",AgeRcs7*Gender,-30.88876158431
+5,"Student, pupil",AgeRcs8*Gender,-11.8763267984767
+6,Domestic tasks and other inactive,Intercept,2.95188151415138
+6,Domestic tasks and other inactive,Gender,-0.917502873444736
+6,Domestic tasks and other inactive,Age,-0.150965210342547
+6,Domestic tasks and other inactive,AgeRcs1,10.6571402187174
+6,Domestic tasks and other inactive,AgeRcs2,-20.9512857184952
+6,Domestic tasks and other inactive,AgeRcs3,11.2994568986597
+6,Domestic tasks and other inactive,AgeRcs4,-1.46292047876983
+6,Domestic tasks and other inactive,AgeRcs5,2.04205947866722
+6,Domestic tasks and other inactive,AgeRcs6,13.0603987117097
+6,Domestic tasks and other inactive,AgeRcs7,-58.9396837980266
+6,Domestic tasks and other inactive,AgeRcs8,71.2044011115346
+6,Domestic tasks and other inactive,EducationISCED01,2.33612422822665
+6,Domestic tasks and other inactive,EducationISCED2,1.50129538885782
+6,Domestic tasks and other inactive,EducationISCED4,-1.58754108298467
+6,Domestic tasks and other inactive,EducationISCED5,-1.34661307310023
+6,Domestic tasks and other inactive,EducationISCED6,-1.48417830385418
+6,Domestic tasks and other inactive,EducationISCED7,-2.08995193363248
+6,Domestic tasks and other inactive,EducationISCED8,-17.8796088330471
+6,Domestic tasks and other inactive,EducationISCED2*SchoolFade,-0.521193491617208
+6,Domestic tasks and other inactive,Age*Gender,-0.0434806873289322
+6,Domestic tasks and other inactive,AgeRcs1*Gender,-3.85341086883002
+6,Domestic tasks and other inactive,AgeRcs2*Gender,9.61933681043389
+6,Domestic tasks and other inactive,AgeRcs3*Gender,-6.76913589910871
+6,Domestic tasks and other inactive,AgeRcs4*Gender,1.42135213123271
+6,Domestic tasks and other inactive,AgeRcs5*Gender,-3.97604420751968
+6,Domestic tasks and other inactive,AgeRcs6*Gender,-3.11702019952799
+6,Domestic tasks and other inactive,AgeRcs7*Gender,55.6159513062044
+6,Domestic tasks and other inactive,AgeRcs8*Gender,-90.1220432606501
