@@ -31,7 +31,7 @@ Country pack for JACARDI Slovenia (ISO3 `SVN`). Horizon: **2025–2055**.
 
 `employment_yearly_check.csv` and `hl_check.csv` sit in this folder for tests only. The simulation JSON does not load them. The static employment check CSV lives in the HealthGPS repo under `src/HealthGPS.Tests/data/jacardi/employment/`.
 
-The HLS CSVs are on disk. `jacardi_model.json` and `jacardi_model_update.json` still name the old single-file slots `hls_coefs.csv` and `hls_update_coefs.csv`. The engine does not read the `hl_*.csv` tables until those slots are replaced. `config.json` still lists HLS on 0–50; the score in these tables is 0–100.
+Both model JSON files name these five tables under `HLS` (`method` `hls_si19`). `config.json` lists HLS on 0–100. `hl_check.csv` is not named by the JSON.
 
 Templates: [`../Jacardi_Template/`](../Jacardi_Template/).
 
@@ -126,6 +126,6 @@ Engine registers `JacardiModel` / `JacardiModelUpdate`. Education (lookup + Part
 
 `mother_group_*`, `*_by_mother_*`, `employment_yearly_*`, `statutory_retirement_by_year.csv`, `employment_education_map.csv`, and `employment_start_duration_shares.csv` are referenced by the Slovenia JSON.
 
-The five HLS runtime CSVs and `hl_check.csv` are in this folder. The JSON slots and the 0–50 range are not updated yet, so a run still does not assign HLS. Smoking, PA, BMI, MedicationAdherence, and SBP remain named slots only.
+HLS is assigned from the five `hl_*.csv` tables: once at 19 or older, then kept, except for an education-group upgrade. Smoking, PA, BMI, MedicationAdherence, and SBP remain named slots only.
 
 **Author:** Mahima Ghosh
