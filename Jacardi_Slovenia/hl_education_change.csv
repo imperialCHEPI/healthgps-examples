@@ -1,0 +1,4 @@
+from_group,to_group,from_education_id,to_education_id,shift
+Basic,Upper secondary,1-2,3,3.661573
+Basic,Tertiary,1-2,4-7,7.194861
+Upper secondary,Tertiary,3,4-7,3.533288

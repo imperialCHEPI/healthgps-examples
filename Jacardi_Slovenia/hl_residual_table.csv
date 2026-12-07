@@ -1,0 +1,190 @@
+cell_id,cell,age_group,education_group,prob,residual,point
+1,18-64 | Basic,18-64,Basic,0,-33.791,extended (not data)
+1,18-64 | Basic,18-64,Basic,0.05,-25.5113,percentile
+1,18-64 | Basic,18-64,Basic,0.1,-17.2315,percentile
+1,18-64 | Basic,18-64,Basic,0.15,-10.1202,percentile
+1,18-64 | Basic,18-64,Basic,0.2,-8.5431,percentile
+1,18-64 | Basic,18-64,Basic,0.25,-6.3651,percentile
+1,18-64 | Basic,18-64,Basic,0.3,-4.771,percentile
+1,18-64 | Basic,18-64,Basic,0.35,-3.1348,percentile
+1,18-64 | Basic,18-64,Basic,0.4,-2.082,percentile
+1,18-64 | Basic,18-64,Basic,0.45,-0.8465,percentile
+1,18-64 | Basic,18-64,Basic,0.5,0.0063,percentile
+1,18-64 | Basic,18-64,Basic,0.55,1.1222,percentile
+1,18-64 | Basic,18-64,Basic,0.6,2.0515,percentile
+1,18-64 | Basic,18-64,Basic,0.65,2.9073,percentile
+1,18-64 | Basic,18-64,Basic,0.7,4.8861,percentile
+1,18-64 | Basic,18-64,Basic,0.75,7.1002,percentile
+1,18-64 | Basic,18-64,Basic,0.8,9.2431,percentile
+1,18-64 | Basic,18-64,Basic,0.85,12.5928,percentile
+1,18-64 | Basic,18-64,Basic,0.9,15.9736,percentile
+1,18-64 | Basic,18-64,Basic,0.95,25.5062,percentile
+1,18-64 | Basic,18-64,Basic,1,35.0387,extended (not data)
+2,65-74 | Basic,65-74,Basic,0,-27.1473,extended (not data)
+2,65-74 | Basic,65-74,Basic,0.05,-23.3807,percentile
+2,65-74 | Basic,65-74,Basic,0.1,-19.614,percentile
+2,65-74 | Basic,65-74,Basic,0.15,-16.282,percentile
+2,65-74 | Basic,65-74,Basic,0.2,-12.7066,percentile
+2,65-74 | Basic,65-74,Basic,0.25,-8.82,percentile
+2,65-74 | Basic,65-74,Basic,0.3,-5.7517,percentile
+2,65-74 | Basic,65-74,Basic,0.35,-2.3101,percentile
+2,65-74 | Basic,65-74,Basic,0.4,-1.3665,percentile
+2,65-74 | Basic,65-74,Basic,0.45,-0.2592,percentile
+2,65-74 | Basic,65-74,Basic,0.5,0.7674,percentile
+2,65-74 | Basic,65-74,Basic,0.55,2.3092,percentile
+2,65-74 | Basic,65-74,Basic,0.6,3.5831,percentile
+2,65-74 | Basic,65-74,Basic,0.65,4.6181,percentile
+2,65-74 | Basic,65-74,Basic,0.7,5.5866,percentile
+2,65-74 | Basic,65-74,Basic,0.75,7.3287,percentile
+2,65-74 | Basic,65-74,Basic,0.8,11.0183,percentile
+2,65-74 | Basic,65-74,Basic,0.85,14.4554,percentile
+2,65-74 | Basic,65-74,Basic,0.9,18.4527,percentile
+2,65-74 | Basic,65-74,Basic,0.95,22.6204,percentile
+2,65-74 | Basic,65-74,Basic,1,26.7881,extended (not data)
+3,75+ | Basic,75+,Basic,0,-33.4873,extended (not data)
+3,75+ | Basic,75+,Basic,0.05,-27.9014,percentile
+3,75+ | Basic,75+,Basic,0.1,-22.3156,percentile
+3,75+ | Basic,75+,Basic,0.15,-17.4157,percentile
+3,75+ | Basic,75+,Basic,0.2,-14.4671,percentile
+3,75+ | Basic,75+,Basic,0.25,-11.3762,percentile
+3,75+ | Basic,75+,Basic,0.3,-7.6091,percentile
+3,75+ | Basic,75+,Basic,0.35,-3.9347,percentile
+3,75+ | Basic,75+,Basic,0.4,-2.2942,percentile
+3,75+ | Basic,75+,Basic,0.45,-0.7841,percentile
+3,75+ | Basic,75+,Basic,0.5,1.0716,percentile
+3,75+ | Basic,75+,Basic,0.55,4.4932,percentile
+3,75+ | Basic,75+,Basic,0.6,5.5371,percentile
+3,75+ | Basic,75+,Basic,0.65,6.8265,percentile
+3,75+ | Basic,75+,Basic,0.7,7.8723,percentile
+3,75+ | Basic,75+,Basic,0.75,10.3256,percentile
+3,75+ | Basic,75+,Basic,0.8,13.9286,percentile
+3,75+ | Basic,75+,Basic,0.85,17.3768,percentile
+3,75+ | Basic,75+,Basic,0.9,20.9743,percentile
+3,75+ | Basic,75+,Basic,0.95,28.1515,percentile
+3,75+ | Basic,75+,Basic,1,35.3287,extended (not data)
+4,18-64 | Upper secondary,18-64,Upper secondary,0,-22.6546,extended (not data)
+4,18-64 | Upper secondary,18-64,Upper secondary,0.05,-18.6347,percentile
+4,18-64 | Upper secondary,18-64,Upper secondary,0.1,-14.6147,percentile
+4,18-64 | Upper secondary,18-64,Upper secondary,0.15,-11.1979,percentile
+4,18-64 | Upper secondary,18-64,Upper secondary,0.2,-9.3178,percentile
+4,18-64 | Upper secondary,18-64,Upper secondary,0.25,-7.3676,percentile
+4,18-64 | Upper secondary,18-64,Upper secondary,0.3,-6.024,percentile
+4,18-64 | Upper secondary,18-64,Upper secondary,0.35,-4.7082,percentile
+4,18-64 | Upper secondary,18-64,Upper secondary,0.4,-3.7516,percentile
+4,18-64 | Upper secondary,18-64,Upper secondary,0.45,-2.8749,percentile
+4,18-64 | Upper secondary,18-64,Upper secondary,0.5,-1.9594,percentile
+4,18-64 | Upper secondary,18-64,Upper secondary,0.55,-1.0175,percentile
+4,18-64 | Upper secondary,18-64,Upper secondary,0.6,0.2296,percentile
+4,18-64 | Upper secondary,18-64,Upper secondary,0.65,1.8933,percentile
+4,18-64 | Upper secondary,18-64,Upper secondary,0.7,4.3619,percentile
+4,18-64 | Upper secondary,18-64,Upper secondary,0.75,7.3419,percentile
+4,18-64 | Upper secondary,18-64,Upper secondary,0.8,10.459,percentile
+4,18-64 | Upper secondary,18-64,Upper secondary,0.85,14.4065,percentile
+4,18-64 | Upper secondary,18-64,Upper secondary,0.9,18.3983,percentile
+4,18-64 | Upper secondary,18-64,Upper secondary,0.95,23.6864,percentile
+4,18-64 | Upper secondary,18-64,Upper secondary,1,28.9745,extended (not data)
+5,65-74 | Upper secondary,65-74,Upper secondary,0,-22.5785,extended (not data)
+5,65-74 | Upper secondary,65-74,Upper secondary,0.05,-17.5195,percentile
+5,65-74 | Upper secondary,65-74,Upper secondary,0.1,-12.4605,percentile
+5,65-74 | Upper secondary,65-74,Upper secondary,0.15,-9.474,percentile
+5,65-74 | Upper secondary,65-74,Upper secondary,0.2,-7.2157,percentile
+5,65-74 | Upper secondary,65-74,Upper secondary,0.25,-6.0331,percentile
+5,65-74 | Upper secondary,65-74,Upper secondary,0.3,-4.8425,percentile
+5,65-74 | Upper secondary,65-74,Upper secondary,0.35,-3.5216,percentile
+5,65-74 | Upper secondary,65-74,Upper secondary,0.4,-2.3074,percentile
+5,65-74 | Upper secondary,65-74,Upper secondary,0.45,-1.2096,percentile
+5,65-74 | Upper secondary,65-74,Upper secondary,0.5,-0.196,percentile
+5,65-74 | Upper secondary,65-74,Upper secondary,0.55,0.782,percentile
+5,65-74 | Upper secondary,65-74,Upper secondary,0.6,1.539,percentile
+5,65-74 | Upper secondary,65-74,Upper secondary,0.65,2.6949,percentile
+5,65-74 | Upper secondary,65-74,Upper secondary,0.7,3.5495,percentile
+5,65-74 | Upper secondary,65-74,Upper secondary,0.75,5.8039,percentile
+5,65-74 | Upper secondary,65-74,Upper secondary,0.8,8.6944,percentile
+5,65-74 | Upper secondary,65-74,Upper secondary,0.85,11.8342,percentile
+5,65-74 | Upper secondary,65-74,Upper secondary,0.9,17.0012,percentile
+5,65-74 | Upper secondary,65-74,Upper secondary,0.95,23.2246,percentile
+5,65-74 | Upper secondary,65-74,Upper secondary,1,29.4479,extended (not data)
+6,75+ | Upper secondary,75+,Upper secondary,0,-34.281,extended (not data)
+6,75+ | Upper secondary,75+,Upper secondary,0.05,-26.3629,percentile
+6,75+ | Upper secondary,75+,Upper secondary,0.1,-18.4447,percentile
+6,75+ | Upper secondary,75+,Upper secondary,0.15,-13.2347,percentile
+6,75+ | Upper secondary,75+,Upper secondary,0.2,-10.2888,percentile
+6,75+ | Upper secondary,75+,Upper secondary,0.25,-7.0246,percentile
+6,75+ | Upper secondary,75+,Upper secondary,0.3,-5.0622,percentile
+6,75+ | Upper secondary,75+,Upper secondary,0.35,-3.1312,percentile
+6,75+ | Upper secondary,75+,Upper secondary,0.4,-1.5508,percentile
+6,75+ | Upper secondary,75+,Upper secondary,0.45,-0.1863,percentile
+6,75+ | Upper secondary,75+,Upper secondary,0.5,2.4946,percentile
+6,75+ | Upper secondary,75+,Upper secondary,0.55,3.732,percentile
+6,75+ | Upper secondary,75+,Upper secondary,0.6,4.8387,percentile
+6,75+ | Upper secondary,75+,Upper secondary,0.65,5.655,percentile
+6,75+ | Upper secondary,75+,Upper secondary,0.7,6.4107,percentile
+6,75+ | Upper secondary,75+,Upper secondary,0.75,6.9529,percentile
+6,75+ | Upper secondary,75+,Upper secondary,0.8,7.9363,percentile
+6,75+ | Upper secondary,75+,Upper secondary,0.85,11.5659,percentile
+6,75+ | Upper secondary,75+,Upper secondary,0.9,16.606,percentile
+6,75+ | Upper secondary,75+,Upper secondary,0.95,21.684,percentile
+6,75+ | Upper secondary,75+,Upper secondary,1,26.7621,extended (not data)
+7,18-64 | Tertiary,18-64,Tertiary,0,-24.5243,extended (not data)
+7,18-64 | Tertiary,18-64,Tertiary,0.05,-19.7044,percentile
+7,18-64 | Tertiary,18-64,Tertiary,0.1,-14.8845,percentile
+7,18-64 | Tertiary,18-64,Tertiary,0.15,-12.7407,percentile
+7,18-64 | Tertiary,18-64,Tertiary,0.2,-10.8758,percentile
+7,18-64 | Tertiary,18-64,Tertiary,0.25,-9.0708,percentile
+7,18-64 | Tertiary,18-64,Tertiary,0.3,-7.6406,percentile
+7,18-64 | Tertiary,18-64,Tertiary,0.35,-6.3564,percentile
+7,18-64 | Tertiary,18-64,Tertiary,0.4,-5.1145,percentile
+7,18-64 | Tertiary,18-64,Tertiary,0.45,-3.1536,percentile
+7,18-64 | Tertiary,18-64,Tertiary,0.5,-1.4976,percentile
+7,18-64 | Tertiary,18-64,Tertiary,0.55,0.2969,percentile
+7,18-64 | Tertiary,18-64,Tertiary,0.6,2.4596,percentile
+7,18-64 | Tertiary,18-64,Tertiary,0.65,5.281,percentile
+7,18-64 | Tertiary,18-64,Tertiary,0.7,7.8355,percentile
+7,18-64 | Tertiary,18-64,Tertiary,0.75,10.0975,percentile
+7,18-64 | Tertiary,18-64,Tertiary,0.8,12.8425,percentile
+7,18-64 | Tertiary,18-64,Tertiary,0.85,15.6036,percentile
+7,18-64 | Tertiary,18-64,Tertiary,0.9,18.9494,percentile
+7,18-64 | Tertiary,18-64,Tertiary,0.95,22.4439,percentile
+7,18-64 | Tertiary,18-64,Tertiary,1,25.9385,extended (not data)
+8,65-74 | Tertiary,65-74,Tertiary,0,-28.4898,extended (not data)
+8,65-74 | Tertiary,65-74,Tertiary,0.05,-21.2766,percentile
+8,65-74 | Tertiary,65-74,Tertiary,0.1,-14.0635,percentile
+8,65-74 | Tertiary,65-74,Tertiary,0.15,-12.2649,percentile
+8,65-74 | Tertiary,65-74,Tertiary,0.2,-10.7573,percentile
+8,65-74 | Tertiary,65-74,Tertiary,0.25,-9.8551,percentile
+8,65-74 | Tertiary,65-74,Tertiary,0.3,-8.1066,percentile
+8,65-74 | Tertiary,65-74,Tertiary,0.35,-6.6396,percentile
+8,65-74 | Tertiary,65-74,Tertiary,0.4,-5.6539,percentile
+8,65-74 | Tertiary,65-74,Tertiary,0.45,-4.8619,percentile
+8,65-74 | Tertiary,65-74,Tertiary,0.5,-3.9083,percentile
+8,65-74 | Tertiary,65-74,Tertiary,0.55,-1.4055,percentile
+8,65-74 | Tertiary,65-74,Tertiary,0.6,1.1469,percentile
+8,65-74 | Tertiary,65-74,Tertiary,0.65,4.6401,percentile
+8,65-74 | Tertiary,65-74,Tertiary,0.7,6.132,percentile
+8,65-74 | Tertiary,65-74,Tertiary,0.75,9.0027,percentile
+8,65-74 | Tertiary,65-74,Tertiary,0.8,10.2838,percentile
+8,65-74 | Tertiary,65-74,Tertiary,0.85,11.5518,percentile
+8,65-74 | Tertiary,65-74,Tertiary,0.9,16.0651,percentile
+8,65-74 | Tertiary,65-74,Tertiary,0.95,23.5617,percentile
+8,65-74 | Tertiary,65-74,Tertiary,1,31.0583,extended (not data)
+9,75+ | Tertiary,75+,Tertiary,0,-31.1835,extended (not data)
+9,75+ | Tertiary,75+,Tertiary,0.05,-24.2413,percentile
+9,75+ | Tertiary,75+,Tertiary,0.1,-17.2991,percentile
+9,75+ | Tertiary,75+,Tertiary,0.15,-14.0388,percentile
+9,75+ | Tertiary,75+,Tertiary,0.2,-12.1898,percentile
+9,75+ | Tertiary,75+,Tertiary,0.25,-9.369,percentile
+9,75+ | Tertiary,75+,Tertiary,0.3,-5.8761,percentile
+9,75+ | Tertiary,75+,Tertiary,0.35,-5.0711,percentile
+9,75+ | Tertiary,75+,Tertiary,0.4,-3.2967,percentile
+9,75+ | Tertiary,75+,Tertiary,0.45,-2.1502,percentile
+9,75+ | Tertiary,75+,Tertiary,0.5,0.5781,percentile
+9,75+ | Tertiary,75+,Tertiary,0.55,1.1907,percentile
+9,75+ | Tertiary,75+,Tertiary,0.6,2.043,percentile
+9,75+ | Tertiary,75+,Tertiary,0.65,4.694,percentile
+9,75+ | Tertiary,75+,Tertiary,0.7,6.7757,percentile
+9,75+ | Tertiary,75+,Tertiary,0.75,8.8547,percentile
+9,75+ | Tertiary,75+,Tertiary,0.8,10.0702,percentile
+9,75+ | Tertiary,75+,Tertiary,0.85,12.5166,percentile
+9,75+ | Tertiary,75+,Tertiary,0.9,17.3606,percentile
+9,75+ | Tertiary,75+,Tertiary,0.95,21.3973,percentile
+9,75+ | Tertiary,75+,Tertiary,1,25.4339,extended (not data)

@@ -1,0 +1,8 @@
+education_id,education_name,UpperSecondary,Tertiary,residual_education_group
+1,ISCED 0-1,0,0,Basic
+2,ISCED 2,0,0,Basic
+3,ISCED 3,1,0,Upper secondary
+4,ISCED 5,0,1,Tertiary
+5,ISCED 6,0,1,Tertiary
+6,ISCED 7,0,1,Tertiary
+7,ISCED 8,0,1,Tertiary
