@@ -1,0 +1,59 @@
+anchor,Category,CategoryName,gender,age_used,age_from,age_to,education_id,condition,value
+delta_E,1,Employed,0,equation,19,24,,below statutory age,0.353213296983386
+delta_E,1,Employed,0,equation,25,29,,below statutory age,0.169142836193806
+delta_E,1,Employed,0,equation,30,39,,below statutory age,-0.156558494701701
+delta_E,1,Employed,0,equation,40,49,,below statutory age,0.232954584609066
+delta_E,1,Employed,0,equation,50,54,,below statutory age,-0.256347292407556
+delta_E,1,Employed,0,equation,55,59,,below statutory age,0.206795778096422
+delta_E,1,Employed,0,equation,60,64,,below statutory age,-0.272383501697402
+delta_E,1,Employed,1,equation,19,24,,below statutory age,0.465578981586674
+delta_E,1,Employed,1,equation,25,29,,below statutory age,0.52902353355534
+delta_E,1,Employed,1,equation,30,39,,below statutory age,-0.0837569516079622
+delta_E,1,Employed,1,equation,40,49,,below statutory age,-0.145200023220258
+delta_E,1,Employed,1,equation,50,54,,below statutory age,-0.336571758389765
+delta_E,1,Employed,1,equation,55,59,,below statutory age,-0.0509631650231654
+delta_E,1,Employed,1,equation,60,64,,below statutory age,0.316425339514032
+delta_R,3,Retired,0,actual,19,24,,below statutory age,-0.938074598991472
+delta_R,3,Retired,0,actual,25,29,,below statutory age,-0.69948050670666
+delta_R,3,Retired,0,actual,30,39,,below statutory age,-0.652627181745479
+delta_R,3,Retired,0,actual,40,49,,below statutory age,-0.307217326592627
+delta_R,3,Retired,0,actual,50,54,,below statutory age,-0.181688490471363
+delta_R,3,Retired,0,actual,55,59,,below statutory age,0.0474081834228763
+delta_R,3,Retired,1,actual,19,24,,below statutory age,-0.767602177590151
+delta_R,3,Retired,1,actual,25,29,,below statutory age,-0.269288317025757
+delta_R,3,Retired,1,actual,30,39,,below statutory age,-0.318471875774202
+delta_R,3,Retired,1,actual,40,49,,below statutory age,-0.00288860588738074
+delta_R,3,Retired,1,actual,50,54,,below statutory age,-0.0274130005422079
+delta_R,3,Retired,1,actual,55,59,,below statutory age,-0.32752475274875
+delta_Un,4,Unable to work due to long-standing health problems,0,actual,19,24,,below statutory age,-0.250456468769805
+delta_Un,4,Unable to work due to long-standing health problems,0,actual,25,29,,below statutory age,-0.212009096301157
+delta_Un,4,Unable to work due to long-standing health problems,0,actual,30,39,,below statutory age,-0.413294739199016
+delta_Un,4,Unable to work due to long-standing health problems,0,actual,40,49,,below statutory age,-0.138126545089373
+delta_Un,4,Unable to work due to long-standing health problems,0,actual,50,54,,below statutory age,0.435574705418639
+delta_Un,4,Unable to work due to long-standing health problems,0,actual,55,59,,below statutory age,0.75123180141203
+delta_Un,4,Unable to work due to long-standing health problems,0,actual,60,64,,below statutory age,0.253663983041764
+delta_Un,4,Unable to work due to long-standing health problems,1,actual,19,24,,below statutory age,-0.124118679425562
+delta_Un,4,Unable to work due to long-standing health problems,1,actual,25,29,,below statutory age,-0.413824064325846
+delta_Un,4,Unable to work due to long-standing health problems,1,actual,30,39,,below statutory age,-0.703702000153475
+delta_Un,4,Unable to work due to long-standing health problems,1,actual,40,49,,below statutory age,-0.402010398673777
+delta_Un,4,Unable to work due to long-standing health problems,1,actual,50,54,,below statutory age,0.0158081117391435
+delta_Un,4,Unable to work due to long-standing health problems,1,actual,55,59,,below statutory age,0.056320031640716
+delta_Un,4,Unable to work due to long-standing health problems,1,actual,60,64,,below statutory age,0.0722550168650147
+k,1,Employed,0,actual,19,110,1,always,-0.713454051794447
+k,1,Employed,0,actual,19,110,2,always,-0.295454605975327
+k,1,Employed,0,actual,19,110,3,always,-0.405193781576054
+k,1,Employed,0,actual,19,110,4,always,0.0140995697150368
+k,1,Employed,0,actual,19,110,5,always,-0.41695686224933
+k,1,Employed,0,actual,19,110,6,always,-0.322302784680812
+k,1,Employed,0,actual,19,110,7,always,-0.0781142055957973
+k,1,Employed,0,actual,19,110,8,always,1.43405561418527
+k,1,Employed,1,actual,19,110,1,always,-0.833261783563443
+k,1,Employed,1,actual,19,110,2,always,-0.508182256620561
+k,1,Employed,1,actual,19,110,3,always,-0.576084985563782
+k,1,Employed,1,actual,19,110,4,always,-0.496422990032175
+k,1,Employed,1,actual,19,110,5,always,-0.586910332544902
+k,1,Employed,1,actual,19,110,6,always,-0.505950138226354
+k,1,Employed,1,actual,19,110,7,always,-0.316385216107383
+k,1,Employed,1,actual,19,110,8,always,0.996614361635376
+u01,4,Unable to work due to long-standing health problems,0,actual,19,110,1,below statutory age,0.41998404637782
+u01,4,Unable to work due to long-standing health problems,1,actual,19,110,1,below statutory age,0.436996412702674
