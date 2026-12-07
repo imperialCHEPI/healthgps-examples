@@ -1,5 +1,5 @@
 {
-    "$comment": "Slovenia update slot — education Part B + employment static Part B (first draw at 19 / temporary hold) + yearly coef slots for later ladder steps.",
+    "$comment": "Slovenia update slot — education Part B (by mother through 25) + employment yearly (17 Nov 2026) + later ladder coef slots.",
     "ModelName": "JacardiModelUpdate",
     "Education": {
         "method": "empirical_lifecycle_update",
@@ -43,7 +43,7 @@
         }
     },
     "Employment": {
-        "method": "multinomial_static",
+        "method": "multinomial_yearly",
         "coefficients": {
             "name": "employment_static_coefs.csv",
             "format": "csv",
@@ -63,6 +63,130 @@
             "columns": {
                 "employment_id": "integer",
                 "employment4_id": "integer"
+            }
+        },
+        "yearly_coefficients": {
+            "name": "employment_yearly_coefs.csv",
+            "format": "csv",
+            "delimiter": ",",
+            "encoding": "ASCII",
+            "columns": {
+                "From": "integer",
+                "Category": "integer",
+                "Factor": "string",
+                "Coefficient": "double"
+            }
+        },
+        "yearly_knots": {
+            "name": "employment_yearly_knots.csv",
+            "format": "csv",
+            "delimiter": ",",
+            "encoding": "ASCII",
+            "columns": {
+                "From": "integer",
+                "n_knots": "integer",
+                "knot_1": "integer",
+                "knot_2": "integer",
+                "knot_3": "integer",
+                "knot_4": "integer",
+                "knot_5": "integer"
+            }
+        },
+        "yearly_anchors": {
+            "name": "employment_yearly_anchors.csv",
+            "format": "csv",
+            "delimiter": ",",
+            "encoding": "ASCII",
+            "columns": {
+                "Category": "integer",
+                "gender": "integer",
+                "age_used": "string",
+                "age_from": "integer",
+                "age_to": "integer",
+                "education_id": "integer",
+                "condition": "string",
+                "value": "double"
+            }
+        },
+        "education_map": {
+            "name": "employment_education_map.csv",
+            "format": "csv",
+            "delimiter": ",",
+            "encoding": "ASCII",
+            "columns": {
+                "education_id": "integer",
+                "EducationScore": "double",
+                "EducationISCED02": "double",
+                "EducationTertiary": "double"
+            }
+        },
+        "start_duration_shares": {
+            "name": "employment_start_duration_shares.csv",
+            "format": "csv",
+            "delimiter": ",",
+            "encoding": "ASCII",
+            "columns": {
+                "age_from": "integer",
+                "age_to": "integer",
+                "gender": "integer",
+                "D0": "double",
+                "D1": "double",
+                "D2": "double"
+            }
+        },
+        "statutory_retirement": {
+            "name": "statutory_retirement_by_year.csv",
+            "format": "csv",
+            "delimiter": ",",
+            "encoding": "ASCII",
+            "columns": {
+                "year": "integer",
+                "shift": "double",
+                "threshold_age": "integer",
+                "retired_share_at_threshold": "double"
+            }
+        }
+    },
+    "MotherGroup": {
+        "method": "empirical_update",
+        "newborn": {
+            "name": "mother_group_newborn_by_year_ssp2.csv",
+            "format": "csv",
+            "delimiter": ",",
+            "encoding": "ASCII",
+            "columns": {
+                "year": "integer",
+                "gender": "integer",
+                "mother_group_id": "integer",
+                "probability": "double"
+            }
+        },
+        "draw_at_19_by_mother": {
+            "name": "education_draw_at_19_by_mother_ssp2.csv",
+            "format": "csv",
+            "delimiter": ",",
+            "encoding": "ASCII",
+            "columns": {
+                "year": "integer",
+                "gender": "integer",
+                "mother_group_id": "integer",
+                "education_id": "integer",
+                "probability": "double"
+            }
+        },
+        "upgrade_transitions_by_mother": {
+            "name": "education_upgrade_transitions_by_mother_ssp2.csv",
+            "format": "csv",
+            "delimiter": ",",
+            "encoding": "ASCII",
+            "columns": {
+                "year": "integer",
+                "age": "integer",
+                "gender": "integer",
+                "mother_group_id": "integer",
+                "from_id": "integer",
+                "to_id": "integer",
+                "probability": "double"
             }
         }
     },

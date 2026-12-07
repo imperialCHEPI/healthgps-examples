@@ -38,6 +38,35 @@
                 "employment_id": "integer",
                 "employment4_id": "integer"
             }
+        },
+        "start_duration_shares": {
+            "name": "employment_start_duration_shares.csv",
+            "format": "csv",
+            "delimiter": ",",
+            "encoding": "ASCII",
+            "columns": {
+                "age_from": "integer",
+                "age_to": "integer",
+                "gender": "integer",
+                "D0": "double",
+                "D1": "double",
+                "D2": "double"
+            }
+        }
+    },
+    "MotherGroup": {
+        "method": "empirical_start",
+        "start": {
+            "name": "mother_group_start_2025.csv",
+            "format": "csv",
+            "delimiter": ",",
+            "encoding": "ASCII",
+            "columns": {
+                "age": "integer",
+                "gender": "integer",
+                "mother_group_id": "integer",
+                "probability": "double"
+            }
         }
     },
     "HLS": {
