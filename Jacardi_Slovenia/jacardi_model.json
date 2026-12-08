@@ -128,7 +128,7 @@
         }
     },
     "Smoking": {
-        "method": "multinomial",
+        "method": "smoking_ehis",
         "coefficients": {
             "name": "smoking_coefs.csv",
             "format": "csv",
@@ -138,6 +138,18 @@
                 "Category": "string",
                 "Factor": "string",
                 "Coefficient": "double"
+            }
+        },
+        "age_sex_part": {
+            "name": "smoking_age_sex_part.csv",
+            "format": "csv",
+            "delimiter": ",",
+            "encoding": "ASCII",
+            "columns": {
+                "age": "integer",
+                "gender": "integer",
+                "AgeSexPart_Occasional": "double",
+                "AgeSexPart_Daily": "double"
             }
         }
     },
