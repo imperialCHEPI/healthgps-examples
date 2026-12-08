@@ -94,7 +94,7 @@
             {
                 "name": "HLS",
                 "level": 3,
-                "range": [0, 50]
+                "range": [0, 100]
             },
             {
                 "name": "Smoking",

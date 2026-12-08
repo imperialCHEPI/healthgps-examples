@@ -38,18 +38,92 @@
                 "employment_id": "integer",
                 "employment4_id": "integer"
             }
+        },
+        "start_duration_shares": {
+            "name": "employment_start_duration_shares.csv",
+            "format": "csv",
+            "delimiter": ",",
+            "encoding": "ASCII",
+            "columns": {
+                "age_from": "integer",
+                "age_to": "integer",
+                "gender": "integer",
+                "D0": "double",
+                "D1": "double",
+                "D2": "double"
+            }
+        }
+    },
+    "MotherGroup": {
+        "method": "empirical_start",
+        "start": {
+            "name": "mother_group_start_2025.csv",
+            "format": "csv",
+            "delimiter": ",",
+            "encoding": "ASCII",
+            "columns": {
+                "age": "integer",
+                "gender": "integer",
+                "mother_group_id": "integer",
+                "probability": "double"
+            }
         }
     },
     "HLS": {
-        "method": "linear",
+        "method": "hls_si19",
         "coefficients": {
-            "name": "hls_coefs.csv",
+            "name": "hl_coefs.csv",
             "format": "csv",
             "delimiter": ",",
             "encoding": "ASCII",
             "columns": {
                 "Factor": "string",
                 "Coefficient": "double"
+            }
+        },
+        "age_part": {
+            "name": "hl_age_part.csv",
+            "format": "csv",
+            "delimiter": ",",
+            "encoding": "ASCII",
+            "columns": {
+                "age": "integer",
+                "AgePart": "double"
+            }
+        },
+        "education_map": {
+            "name": "hl_education_map.csv",
+            "format": "csv",
+            "delimiter": ",",
+            "encoding": "ASCII",
+            "columns": {
+                "education_id": "integer",
+                "UpperSecondary": "double",
+                "Tertiary": "double",
+                "residual_education_group": "string"
+            }
+        },
+        "residual_table": {
+            "name": "hl_residual_table.csv",
+            "format": "csv",
+            "delimiter": ",",
+            "encoding": "ASCII",
+            "columns": {
+                "age_group": "string",
+                "education_group": "string",
+                "prob": "double",
+                "residual": "double"
+            }
+        },
+        "education_change": {
+            "name": "hl_education_change.csv",
+            "format": "csv",
+            "delimiter": ",",
+            "encoding": "ASCII",
+            "columns": {
+                "from_group": "string",
+                "to_group": "string",
+                "shift": "double"
             }
         }
     },
