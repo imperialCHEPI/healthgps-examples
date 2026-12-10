@@ -127,42 +127,29 @@
             }
         }
     },
-    "Smoking": {
-        "method": "smoking_ehis",
-        "coefficients": {
-            "name": "smoking_coefs.csv",
-            "format": "csv",
-            "delimiter": ",",
-            "encoding": "ASCII",
-            "columns": {
-                "Category": "string",
-                "Factor": "string",
-                "Coefficient": "double"
-            }
-        },
-        "age_sex_part": {
-            "name": "smoking_age_sex_part.csv",
-            "format": "csv",
-            "delimiter": ",",
-            "encoding": "ASCII",
-            "columns": {
-                "age": "integer",
-                "gender": "integer",
-                "AgeSexPart_Occasional": "double",
-                "AgeSexPart_Daily": "double"
-            }
-        }
-    },
     "PhysicalActivity": {
-        "method": "linear",
+        "method": "pa_ehis",
         "coefficients": {
             "name": "pa_coefs.csv",
             "format": "csv",
             "delimiter": ",",
             "encoding": "ASCII",
             "columns": {
+                "Equation": "string",
                 "Factor": "string",
                 "Coefficient": "double"
+            }
+        },
+        "age_sex_part": {
+            "name": "pa_age_sex_part.csv",
+            "format": "csv",
+            "delimiter": ",",
+            "encoding": "ASCII",
+            "columns": {
+                "age": "integer",
+                "gender": "integer",
+                "AgeSexPart_active": "double",
+                "AgeSexPart_days_active": "double"
             }
         }
     },

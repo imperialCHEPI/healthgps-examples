@@ -44,10 +44,11 @@ Templates: [`../Jacardi_Template/`](../Jacardi_Template/).
 | 1 | Education | `education_lookup.csv` | `education_draw_at_19_ssp2.csv` and `education_upgrade_transitions_ssp2.csv`. Ages 19–25 with a mother group use the `*_by_mother_*` files. From 26 everyone uses the original upgrades. |
 | 2 | EmploymentDetailed (1–6) + Employment (1–4) | `employment_static_coefs.csv` + `employment_4cat_recode.csv` + start-duration shares | Same static files for the first draw at 19, then the yearly files (17 Nov 2026). The first draw does not also transition that year. |
 | 3 | HLS (0–100) | `hl_coefs.csv` + `hl_age_part.csv` + `hl_education_map.csv` + `hl_residual_table.csv` | Keep the score. The only later change is `hl_education_change.csv` when the education group rises. |
-| 4–6 | Smoking, PA, BMI, MedicationAdherence, SBP | Named slots in `jacardi_model.json` | Named slots in `jacardi_model_update.json`. Those coefficient CSVs are not in this pack. |
+| 4 | Physical activity (days 0–7) | `pa_coefs.csv` + `pa_age_sex_part.csv` | Same two files. One `PaU` for life; the days are read again every year. `pa_check.csv` is tests only. Not a risk factor. The engine does not assign it yet. |
+| 5–6 | BMI, MedicationAdherence, SBP | Named slots in `jacardi_model.json` | Named slots in `jacardi_model_update.json`. Those coefficient CSVs are not in this pack. |
 | diseases | Colorectal cancer, cervical cancer | `running.diseases` in `config.json` | DiseaseModule. Myocardial infarction is not in this config. |
 
-Education, mother-group, employment, and the five HLS runtime CSVs are on disk. Smoking through SBP are still named slots only. The engine does not invent those models.
+Education, mother-group, employment, the five HLS runtime CSVs, and the two physical-activity runtime CSVs are on disk. BMI, medication, and SBP coefficient files are not in this pack. BMI and SBP are the disease risk factors. Physical activity is not a risk factor and has no relative-risk file. It is on the ladder so BMI can read the days. Diseases see activity only through BMI. Medication is not a risk factor either. `project_requirements.physical_activity.enabled` stays false, so activity is not pulled into the factors-mean adjustment.
 
 ## Factors mean (baseline_adjustments)
 
@@ -86,7 +87,7 @@ flowchart TD
 
 ## Whole ladder
 
-One person, from the start year through a later year. Smoking, physical activity, BMI, medication, SBP, and myocardial infarction are still unwired.
+One person, from the start year through a later year. Physical activity is named in the JSON and is not assigned by the engine yet. BMI, medication, and SBP are still unwired.
 
 ```mermaid
 flowchart TD
@@ -106,7 +107,7 @@ flowchart TD
   EmpFirst[Static first draw then stop]
   EmpYear[Yearly transition or statutory retirement]
   HlsB[HLS: first draw or education-group shift or keep]
-  Later[Smoking PA BMI medication SBP MI not built]
+  Later[PA JSON only then BMI medication SBP]
   Start --> Demo --> Young
   Young -->|yes| MotherStart --> EduA
   Young -->|no| NoMother --> EduA
@@ -126,6 +127,6 @@ Engine registers `JacardiModel` / `JacardiModelUpdate`. Education (lookup + Part
 
 `mother_group_*`, `*_by_mother_*`, `employment_yearly_*`, `statutory_retirement_by_year.csv`, `employment_education_map.csv`, and `employment_start_duration_shares.csv` are referenced by the Slovenia JSON.
 
-HLS is assigned from the five `hl_*.csv` tables: once at 19 or older, then kept, except for an education-group upgrade. Smoking, PA, BMI, MedicationAdherence, and SBP remain named slots only.
+HLS is assigned from the five `hl_*.csv` tables: once at 19 or older, then kept, except for an education-group upgrade. The first draw also stores `HlDev`, which physical activity will read. Physical activity JSON names `pa_coefs.csv` and `pa_age_sex_part.csv` on both model files (`method` `pa_ehis`). The days are a whole number 0–7. Under 19 the placeholder is 0 and must not be used. From 19 on, one `PaU` is kept and the days are read again every year from age, sex, education, employment, and `HlDev`. The engine does not assign physical activity yet. BMI, medication, and SBP remain named slots only.
 
 **Author:** Mahima Ghosh
