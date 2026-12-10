@@ -275,15 +275,39 @@
         }
     },
     "BMI": {
-        "method": "linear",
+        "method": "bmi_ehis",
         "coefficients": {
-            "name": "bmi_update_coefs.csv",
+            "name": "bmi_coefs.csv",
             "format": "csv",
             "delimiter": ",",
             "encoding": "ASCII",
             "columns": {
+                "Equation": "string",
                 "Factor": "string",
                 "Coefficient": "double"
+            }
+        },
+        "age_sex_part": {
+            "name": "bmi_age_sex_part.csv",
+            "format": "csv",
+            "delimiter": ",",
+            "encoding": "ASCII",
+            "columns": {
+                "age": "integer",
+                "gender": "integer",
+                "AgeSexPart_mean": "double",
+                "AgeSexPart_spread": "double"
+            }
+        },
+        "deviation_table": {
+            "name": "bmi_deviation_table.csv",
+            "format": "csv",
+            "delimiter": ",",
+            "encoding": "ASCII",
+            "columns": {
+                "gender": "integer",
+                "prob": "double",
+                "value": "double"
             }
         }
     },
