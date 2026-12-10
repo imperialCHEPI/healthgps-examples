@@ -1,0 +1,16 @@
+Equation,Factor,Coefficient,StdError
+mean,Intercept,24.187332,0.2997
+mean,UpperSecondary,-0.858904,0.1646
+mean,Tertiary,-2.224002,0.1877
+mean,Male*UpperSecondary,1.247981,0.2577
+mean,Male*Tertiary,1.691251,0.2821
+mean,Unemployed,0.341856,0.1888
+mean,Student,-0.691111,0.2125
+mean,NotInLabourForce,0.354083,0.182
+mean,LeisureDays,-0.183066,0.0165
+mean,HLDeviation10,6e-04,
+mean,AgeSexPart,1,
+spread,Intercept,1.357431,
+spread,UpperSecondary,-0.103913,
+spread,Tertiary,-0.233909,
+spread,AgeSexPart,1,
