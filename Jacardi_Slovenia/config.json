@@ -45,7 +45,6 @@
                 "Education": "integer",
                 "Employment": "integer",
                 "HLS": "double",
-                "Smoking": "integer",
                 "PhysicalActivity": "double",
                 "BMI": "double",
                 "MedicationAdherence": "integer",
@@ -95,11 +94,6 @@
                 "name": "HLS",
                 "level": 3,
                 "range": [0, 100]
-            },
-            {
-                "name": "Smoking",
-                "level": 4,
-                "range": [0, 2]
             },
             {
                 "name": "PhysicalActivity",
