@@ -46,10 +46,12 @@ Templates: [`../Jacardi_Template/`](../Jacardi_Template/).
 | 3 | HLS (0–100) | `hl_coefs.csv` + `hl_age_part.csv` + `hl_education_map.csv` + `hl_residual_table.csv` | Keep the score. The only later change is `hl_education_change.csv` when the education group rises. |
 | 4 | Physical activity (days 0–7) | `pa_coefs.csv` + `pa_age_sex_part.csv` | Same two files. One `PaU` for life; the days are read again every year. `pa_check.csv` is tests only. Not a risk factor. |
 | 5 | BMI (kg/m², clamp 12–60) | `bmi_coefs.csv` + `bmi_age_sex_part.csv` + `bmi_deviation_table.csv` | Same three files. One `BmiZ` drifts each year. `bmi_check.csv` is tests only. Disease risk factor. Placeholder 12 under 19. |
-| 5–6 | MedicationAdherence, SBP | Named slots in `jacardi_model.json` | Named slots in `jacardi_model_update.json`. Those coefficient CSVs are not in this pack. |
-| diseases | Colorectal cancer, cervical cancer | `running.diseases` in `config.json` | DiseaseModule. Myocardial infarction is not in this config. |
+| — | Untreated SBP, then medication, then final SBP | See the two rows below. The engine does not assign them yet. | Same files every year. Untreated SBP is not stored as its own result. |
+| 5 | Medication (0 or 1) | `medication_coefs.csv` + `medication_age_sex_part.csv` + `medication_drift.csv` | Same three files. Not a risk factor. `medication_check.csv` is tests only. Needs `sbp_z` from the untreated step, and `post_mi` from an earlier year. |
+| 6 | SBP (mmHg), the stored value | `sbp_coefs.csv` + `sbp_age_sex_part.csv` + `sbp_children_3_17.csv` | Same three files. Disease risk factor. Final SBP is untreated minus 10 if medicated. `sbp_check.csv` is tests only. |
+| diseases | Chronic kidney disease, hypertensive heart disease, intracerebral hemorrhage, ischaemic heart disease, ischaemic stroke, liver cancer, myocardial infarction, post-MI, stroke, subarachnoid hemorrhage | `running.diseases` in `config.json` | DiseaseModule. Everyone with myocardial infarction also has ischaemic heart disease. The reverse is not true. That rule is not in the engine yet. |
 
-Education, mother-group, employment, the five HLS runtime CSVs, the two physical-activity runtime CSVs, and the three BMI runtime CSVs are on disk. Medication and SBP coefficient files are not in this pack. BMI and SBP are the disease risk factors. Physical activity is not a risk factor and has no relative-risk file. It is on the ladder so BMI can read the days. Diseases see activity only through BMI. Medication is not a risk factor either. `project_requirements.physical_activity.enabled` stays false, so activity is not pulled into the factors-mean adjustment.
+Education, mother-group, employment, the five HLS runtime CSVs, the physical-activity CSVs, the BMI CSVs, the medication CSVs, and the SBP CSVs are on disk. BMI and SBP are the disease risk factors. Physical activity and medication are not. Activity reaches diseases through BMI and through blood pressure. Medication changes the stored SBP. `project_requirements.physical_activity.enabled` stays false, so activity is not pulled into the factors-mean adjustment.
 
 ## Factors mean (baseline_adjustments)
 
@@ -88,7 +90,7 @@ flowchart TD
 
 ## Whole ladder
 
-One person, from the start year through a later year. Physical activity is assigned after HLS, then BMI. Medication and SBP are still unwired. BMI and SBP are the disease risk factors.
+One person, from the start year through a later year. Physical activity and BMI are assigned. Medication and SBP are named in the JSON and are not assigned by the engine yet. The order, once coded, is untreated SBP, then medication, then final SBP. BMI and SBP are the disease risk factors.
 
 ```mermaid
 flowchart TD
@@ -112,18 +114,21 @@ flowchart TD
   HlsB[HLS: first draw or education-group shift or keep]
   PaB[Activity re-read from the stored PaU]
   BmiB[BMI: drift BmiZ, then read the mean again]
-  Later[Medication and SBP not built]
+  Untreated[Untreated SBP from level, BMI, activity, and SbpZ]
+  Med[Medication from MedE, SbpZ, BMI, and post_mi]
+  Final[Final SBP is untreated minus 10 if medicated]
+  Diseases[Diseases read BMI and final SBP]
   Start --> Demo --> Young
   Young -->|yes| MotherStart --> EduA
   Young -->|no| NoMother --> EduA
-  EduA --> EmpA --> HlsA --> PaA --> BmiA
+  EduA --> EmpA --> HlsA --> PaA --> BmiA --> Untreated
   Year --> Baby
   Baby -->|yes| MotherBirth --> EduB
   Baby -->|no| EduB
   EduB --> EmpB
   EmpB -->|yes| EmpFirst --> HlsB
   EmpB -->|no| EmpYear --> HlsB
-  HlsB --> PaB --> BmiB --> Later
+  HlsB --> PaB --> BmiB --> Untreated --> Med --> Final --> Diseases
 ```
 
 ## Status
@@ -132,6 +137,6 @@ Engine registers `JacardiModel` / `JacardiModelUpdate`. Education (lookup + Part
 
 `mother_group_*`, `*_by_mother_*`, `employment_yearly_*`, `statutory_retirement_by_year.csv`, `employment_education_map.csv`, and `employment_start_duration_shares.csv` are referenced by the Slovenia JSON.
 
-HLS is assigned from the five `hl_*.csv` tables: once at 19 or older, then kept, except for an education-group upgrade. The first draw also stores `HlDev`, which physical activity will read. Physical activity JSON names `pa_coefs.csv` and `pa_age_sex_part.csv` on both model files (`method` `pa_ehis`). The days are a whole number 0–7. Under 19 the placeholder is 0 and must not be used. From 19 on, one `PaU` is kept and the days are read again every year from age, sex, education, employment, and `HlDev`. Physical activity is assigned from `pa_coefs.csv` and `pa_age_sex_part.csv`: placeholder 0 under 19, and from 19 on one `PaU` with the days read again every year. BMI is assigned from `bmi_coefs.csv`, `bmi_age_sex_part.csv`, and `bmi_deviation_table.csv`: placeholder 12 under 19, and from 19 on a stored `BmiZ` that drifts each year. The mean is read again from current age, education, employment, activity, and `HlDev`. Medication and SBP remain named slots only.
+HLS is assigned from the five `hl_*.csv` tables: once at 19 or older, then kept, except for an education-group upgrade. The first draw also stores `HlDev`, which physical activity will read. Physical activity JSON names `pa_coefs.csv` and `pa_age_sex_part.csv` on both model files (`method` `pa_ehis`). The days are a whole number 0–7. Under 19 the placeholder is 0 and must not be used. From 19 on, one `PaU` is kept and the days are read again every year from age, sex, education, employment, and `HlDev`. Physical activity is assigned from `pa_coefs.csv` and `pa_age_sex_part.csv`: placeholder 0 under 19, and from 19 on one `PaU` with the days read again every year. BMI is assigned from `bmi_coefs.csv`, `bmi_age_sex_part.csv`, and `bmi_deviation_table.csv`: placeholder 12 under 19, and from 19 on a stored `BmiZ` that drifts each year. The mean is read again from current age, education, employment, activity, and `HlDev`. Medication JSON names `medication_coefs.csv`, `medication_age_sex_part.csv`, and `medication_drift.csv` (`method` `medication_ehis`) on both model files. SBP JSON names `sbp_coefs.csv`, `sbp_age_sex_part.csv`, and `sbp_children_3_17.csv` (`method` `sbp_si`) on both model files. The engine does not assign either one yet. Ages 0–2 are in neither SBP table. An MI in year t changes medication from year t+1. Everyone with myocardial infarction also has ischaemic heart disease. The reverse is not true. That disease rule is not coded yet.
 
 **Author:** Mahima Ghosh

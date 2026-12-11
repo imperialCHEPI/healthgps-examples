@@ -1,0 +1,4 @@
+Parameter,Value,Note
+RHO,0.986151,"calibrated: 4% of treated stop per year: OUR ASSUMPTION, loosely based on Caro 1999 (82% of established patients still treated after 4.5 years)"
+C_SBP_LINK,0.146638,"med_z = -C x sbp_z + sqrt(1-C^2) x med_e (SBP package); calibrated: 42% of treated 30-79 below 140 (NCD-RisC 2019)"
+RHO_MED_E,0.986506,"yearly drift of med_e; keeps the drift of med_z at RHO = 0.986151"

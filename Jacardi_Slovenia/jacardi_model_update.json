@@ -312,9 +312,9 @@
         }
     },
     "MedicationAdherence": {
-        "method": "logistic",
+        "method": "medication_ehis",
         "coefficients": {
-            "name": "medication_update_coefs.csv",
+            "name": "medication_coefs.csv",
             "format": "csv",
             "delimiter": ",",
             "encoding": "ASCII",
@@ -322,18 +322,63 @@
                 "Factor": "string",
                 "Coefficient": "double"
             }
+        },
+        "age_sex_part": {
+            "name": "medication_age_sex_part.csv",
+            "format": "csv",
+            "delimiter": ",",
+            "encoding": "ASCII",
+            "columns": {
+                "age": "integer",
+                "gender": "integer",
+                "AgeSexPart": "double"
+            }
+        },
+        "drift": {
+            "name": "medication_drift.csv",
+            "format": "csv",
+            "delimiter": ",",
+            "encoding": "ASCII",
+            "columns": {
+                "Parameter": "string",
+                "Value": "double"
+            }
         }
     },
     "SBP": {
-        "method": "linear",
+        "method": "sbp_si",
         "coefficients": {
-            "name": "sbp_update_coefs.csv",
+            "name": "sbp_coefs.csv",
             "format": "csv",
             "delimiter": ",",
             "encoding": "ASCII",
             "columns": {
                 "Factor": "string",
-                "Coefficient": "double"
+                "Value": "double"
+            }
+        },
+        "age_sex_part": {
+            "name": "sbp_age_sex_part.csv",
+            "format": "csv",
+            "delimiter": ",",
+            "encoding": "ASCII",
+            "columns": {
+                "age": "integer",
+                "gender": "integer",
+                "Level": "double",
+                "ResidualSD": "double"
+            }
+        },
+        "children": {
+            "name": "sbp_children_3_17.csv",
+            "format": "csv",
+            "delimiter": ",",
+            "encoding": "ASCII",
+            "columns": {
+                "age": "integer",
+                "gender": "integer",
+                "mean_sbp": "double",
+                "sd_sbp": "double"
             }
         }
     }
