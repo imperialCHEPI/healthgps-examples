@@ -1,0 +1,15 @@
+Factor,Value,Note
+BMI,1,mmHg per BMI point
+BMIReference,26,centring
+LeisureDays,-0.5,mmHg per leisure day (PE6)
+LeisureDaysCap,3,days
+Medication,-10,mmHg if on BP medication (final = untreated - 10)
+RhoSBP,0.97,yearly drift of sbp_z
+MedLinkC,0.146638,med_z = -C sbp_z + sqrt(1-C^2) med_e
+RhoMedOwnPart,0.986506,yearly drift of med_e (keeps med_z drift 0.986151)
+Female_UpperSecondary,-1.5,"mmHg vs basic education, direct part"
+Female_Tertiary,-3,"mmHg vs basic education, direct part"
+Male_UpperSecondary,-0.5,"mmHg vs basic education, direct part"
+Male_Tertiary,-1,"mmHg vs basic education, direct part"
+Employment,0,no term
+HealthLiteracy,0,no direct term

@@ -53,7 +53,7 @@
         },
         "settings": {
             "country_code": "SVN",
-            "size_fraction": 0.0001,
+            "size_fraction": 0.001,
             "age_range": [0, 110]
         }
     },
@@ -131,8 +131,19 @@
         "start_time": 2025,
         "stop_time": 2055,
         "trial_runs": 1,
-        "sync_timeout_ms": 15000,
-        "diseases": ["colorectalcancer", "cervicalcancer"],
+        "sync_timeout_ms": 1500000000000000,
+        "diseases": [
+            "chronickidneydisease",
+            "hypertensiveheartdisease",
+            "intracerebralhemorrhage",
+            "ischemicheartdisease",
+            "ischemicstroke",
+            "livercancer",
+            "myocardial",
+            "postmi",
+            "stroke",
+            "subarachnoidhemorrhage"
+        ],
         "interventions": {
             "active_type_id": null,
             "types": {}
