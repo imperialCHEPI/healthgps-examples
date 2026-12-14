@@ -29,8 +29,8 @@
         }
     },
     "data": {
-        "source": "https://github.com/imperialCHEPI/healthgps-data/releases/download/jacardiv1/7countriesdata.zip",
-        "checksum": "fe291ff7d064ff859e1ccc2568a47b81ffc247346cf201db48ea8fb4a21c8d18"
+        "source": "https://github.com/imperialCHEPI/healthgps-data/releases/download/jacardi-Sloveniav1/slovenia-data.zip",
+        "checksum": "4178f3a0536b263b49d28c3fb31f1aef9cf852f3462aca7e5315a19898be0722"
     },
     "inputs": {
         "dataset": {
