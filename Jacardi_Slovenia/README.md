@@ -53,6 +53,10 @@ Templates: [`../Jacardi_Template/`](../Jacardi_Template/).
 
 Education, mother-group, employment, the five HLS runtime CSVs, the physical-activity CSVs, the BMI CSVs, the medication CSVs, and the SBP CSVs are on disk. BMI and SBP are the disease risk factors. Physical activity and medication are not. Activity reaches diseases through BMI and through blood pressure. Medication changes the stored SBP. `project_requirements.physical_activity.enabled` stays false, so activity is not pulled into the factors-mean adjustment.
 
+For ischaemic heart disease, myocardial infarction, and stroke, the data pack keeps the original `*_bmi.csv` for runs with no SBP and adds `*_bmi_nosbp.csv` for runs that list SBP. The engine reads `*_bmi_nosbp.csv` when it is present and otherwise keeps the original file. The other diseases have one BMI file.
+
+Acute myocardial infarction lasts one year. Everyone with an MI has ischaemic heart disease. The reverse is not true. At the start, IHD prevalence stays the GBD draw, and an MI outside that draw is cleared. A new MI during the run starts IHD, using the incidence file that already leaves those onsets out. When the acute year ends, `postmi` starts for life. The relative risks are `myocardial_ischemicheartdisease.csv` and `myocardial_postmi.csv` in the data pack. `mi_ihd_rates_by_age_sex.csv` and `mi_ihd_check_by_age_band.csv` are named on both model JSON files as the audit tables.
+
 ## Factors mean (baseline_adjustments)
 
 With `project_requirements.risk_factors.adjust_to_factors_mean: false`, JACARDI does not calibrate risk factors to population means — no `FactorsMean.*.csv` is needed. Omit `baseline_adjustments.file_names` entirely (do not use `"file_names": {}`; the config schema requires `factorsmean_male` / `factorsmean_female` if that object is present). HLM/FINCH packs still list those files because their loaders read them at init even when adjustment is off.

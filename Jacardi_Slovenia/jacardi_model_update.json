@@ -381,5 +381,33 @@
                 "sd_sbp": "double"
             }
         }
+    },
+    "MiIhd": {
+        "method": "mi_within_ihd",
+        "rates_by_age_sex": {
+            "name": "mi_ihd_rates_by_age_sex.csv",
+            "format": "csv",
+            "delimiter": ",",
+            "encoding": "ASCII",
+            "columns": {
+                "age": "integer",
+                "sex": "string",
+                "rr_mi_ihd": "double",
+                "rr_mi_postmi_extra": "double"
+            }
+        },
+        "check_by_age_band": {
+            "name": "mi_ihd_check_by_age_band.csv",
+            "format": "csv",
+            "delimiter": ",",
+            "encoding": "ASCII",
+            "columns": {
+                "sex": "string",
+                "ages": "string",
+                "first_mi": "integer",
+                "repeat_mi": "integer",
+                "mi_history": "integer"
+            }
+        }
     }
 }
