@@ -133,16 +133,22 @@
         "trial_runs": 1,
         "sync_timeout_ms": 1500000000000000,
         "diseases": [
+            "alzheimer",
+            "asthma",
             "chronickidneydisease",
+            "colorectalcancer",
+            "diabetes",
+            "gallbladder",
             "hypertensiveheartdisease",
-            "intracerebralhemorrhage",
             "ischemicheartdisease",
-            "ischemicstroke",
+            "kidneycancer",
             "livercancer",
+            "lowbackpain",
             "myocardial",
+            "osteoarthritiship",
+            "osteoarthritisknee",
             "postmi",
-            "stroke",
-            "subarachnoidhemorrhage"
+            "stroke"
         ],
         "interventions": {
             "active_type_id": null,
