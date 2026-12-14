@@ -1,0 +1,11 @@
+Factor,Coefficient,StdError,Note
+Intercept,-4.997983,,"EHIS 2007 intercept, lowered so the national share stays 24.2% with the HL term"
+UpperSecondary,-0.318059,0.1668,""
+Tertiary,-0.450077,0.2259,""
+Unemployed,0.063732,0.3064,""
+NotInLabourForce,-0.025935,0.2565,""
+BMI5,0.724008,0.0963,""
+AgeSexPart,1,,from medication_age_sex_part.csv
+HealthLiteracyDev,0.029134,,per HL point of hl_dev; OUR ASSUMPTION from Teles & Kaya 2021 (odds x1.34 per +10); sensitivity 0 and 0.009531 (x1.1)
+PostMI,1.493949,,"people with an MI in an earlier cycle; AgeMI10 = (min(age, 95) - 65) / 10; target: PLACEHOLDER: any-of-4 x 70/82.5"
+PostMIAge10,-1.016505,,"people with an MI in an earlier cycle; AgeMI10 = (min(age, 95) - 65) / 10; target: PLACEHOLDER: any-of-4 x 70/82.5"
