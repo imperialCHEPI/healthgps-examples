@@ -29,8 +29,8 @@
         }
     },
     "data": {
-        "source": "https://github.com/imperialCHEPI/healthgps-data/releases/download/jacardi-Sloveniav2/slovenia-datav2.zip",
-        "checksum": "0e6f2e066717b467481bbef2cbf1e45ae9d3a2bc1abea56ce13b4ef3fa3e67ba"
+        "source": "https://github.com/imperialCHEPI/healthgps-data/releases/download/jacardi-Sloveniav3/slovenia-datav3.zip",
+        "checksum": "4b246a07534eb693c8ae4eac2219dd3886dad19faac655132f1eb3d236316637"
     },
     "inputs": {
         "dataset": {
@@ -147,7 +147,6 @@
             "myocardial",
             "osteoarthritiship",
             "osteoarthritisknee",
-            "postmi",
             "stroke"
         ],
         "interventions": {
